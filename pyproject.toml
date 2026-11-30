@@ -160,7 +160,7 @@ survivalpfn = [
 # no direct-reference/hatchling wrinkle the way the survivalpfn extra
 # needed.
 meds_tab = [
-    "meds-tab>=0.5.1",
+    "meds-tab>=0.6.0",
 ]
 
 # Frozen text-encoder embeddings for the notes sidecar
