@@ -2700,7 +2700,7 @@ requires-dist = [
     { name = "sentencepiece", marker = "extra == 'text'", specifier = ">=0.2.3" },
     { name = "sqlalchemy", marker = "extra == 'gemini'", specifier = ">=2.1.9" },
     { name = "survivalpfn", marker = "extra == 'survivalpfn'", git = "https://github.com/rgklab/SurvivalPFN.git" },
-    { name = "tabicl", marker = "extra == 'tabicl'", specifier = ">=2.2.0" },
+    { name = "tabicl", marker = "extra == 'tabicl'", specifier = ">=2.2.1" },
     { name = "torch", marker = "sys_platform != 'linux'", specifier = ">=2.12.1" },
     { name = "torch", marker = "sys_platform == 'linux'", specifier = "==2.6.0", index = "https://download.pytorch.org/whl/cu124" },
     { name = "transformers", marker = "extra == 'text'", specifier = ">=5.24.1" },
@@ -4241,7 +4241,7 @@ wheels = [
 
 [[package]]
 name = "tabicl"
-version = "2.2.0"
+version = "2.2.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "einops" },
@@ -4250,13 +4250,14 @@ dependencies = [
     { name = "psutil" },
     { name = "scikit-learn" },
     { name = "scipy" },
+    { name = "tokenizers" },
     { name = "torch", version = "2.6.0+cu124", source = { registry = "https://download.pytorch.org/whl/cu124" }, marker = "sys_platform == 'linux'" },
     { name = "torch", version = "2.14.1", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform != 'linux'" },
     { name = "tqdm" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d4/81/ee11ac72b33c2b87f7337c99238fd2700128791edceb558b63bb30556b73/tabicl-2.2.0.tar.gz", hash = "sha256:dfc41f2acd9603e4402cedae9e42f9922cfb8cfc9fcf7901d773e26609e47e21", size = 268084, upload-time = "2026-09-02T15:13:38.59Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/94/88/1fec0c333e63b0ac69760ea459a32a9a3ed63cddd628c5f15847a531ed33/tabicl-2.2.1.tar.gz", hash = "sha256:cf21cdd180d9169e970ca8ea7956dc338824f0ec8c65676ce2194b391c85d1e1", size = 272374, upload-time = "2026-12-04T09:14:47.885Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/77/22/bbac2df399b8ed5a699bde38496ebb129a045c5d160fe52786727de932f3/tabicl-2.2.0-py3-none-any.whl", hash = "sha256:c80b8ec2719be26bc0bf1dd758a2361f58019d8f7877038b785529a425789ce4", size = 310448, upload-time = "2026-09-02T15:13:36.629Z" },
+    { url = "https://files.pythonhosted.org/packages/82/34/c0bd4319748b0848c649083acef14cc6c724fe269d9c3de27a60ce7b1a46/tabicl-2.2.1-py3-none-any.whl", hash = "sha256:e90d979c5e4e93848d48ebe42fcdf77181617a57c56c1ac18b92bd81aa734f0f", size = 312552, upload-time = "2026-12-04T09:14:45.96Z" },
 ]
 
 [[package]]
