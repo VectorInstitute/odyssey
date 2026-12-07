@@ -23,7 +23,7 @@ repos:
     - id: check-toml
 
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.13.10
+    rev: 0.13.13
     hooks:
       - id: uv-lock
 
@@ -46,7 +46,7 @@ repos:
       exclude: 'tests|scripts/cohort/cohort_check_(mimic|eicu)\.py'
 
   - repo: https://github.com/crate-ci/typos
-    rev: v1.52.2
+    rev: v1.53.0
     hooks:
       - id: typos
         args: []
