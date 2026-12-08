@@ -1932,7 +1932,7 @@ download = [
 
 [[package]]
 name = "meds-tab"
-version = "0.6.0"
+version = "0.7.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "hydra-core" },
@@ -1952,17 +1952,17 @@ dependencies = [
     { name = "tqdm" },
     { name = "xgboost" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b2/76/9efe53fadc32871662fb9ea2e26dc5daa0c68290094bd53b49e84a6345be/meds_tab-0.6.0.tar.gz", hash = "sha256:369453aa6a535f90f0eae7ffd561f44d4ff7e1204c6a9280edb9d0c595a10883", size = 1543391, upload-time = "2026-11-26T05:30:52.318Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/54/4c/76fa8b3df99558cf939e2e1d5c62eb8395db676da8124d15c0b70496e144/meds_tab-0.7.0.tar.gz", hash = "sha256:0c334a18008b217ee73cc1c5df5f5cc103a275c7cefa77737fdd78f6050f20c8", size = 1557743, upload-time = "2026-12-04T04:36:39.989Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/71/6e/2494294b3907967951f50f8d1ab2dc0400d78135c940464a27bfa86b4dbb/meds_tab-0.6.0-cp312-cp312-macosx_15_0_arm64.whl", hash = "sha256:3647e3e62a7d9dddc7907527763060eeaff5ea651029ff188d3998b71511d49a", size = 510872, upload-time = "2026-11-26T05:30:39.496Z" },
-    { url = "https://files.pythonhosted.org/packages/65/79/bf13cdb12d389a6470777f02612c2f0d7718958249a49fc1c94d587a473d/meds_tab-0.6.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:0e691f1e244caf11848d7602fa18da9b0c1c6c28ababcb9710bd546c12a82fef", size = 2140623, upload-time = "2026-11-26T05:30:41.024Z" },
-    { url = "https://files.pythonhosted.org/packages/03/7c/28e869f6f297d538a32e036288ded3e56771ef467aec5dbc8f8ba561a407/meds_tab-0.6.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:10a18bc107d35fd0f27fe254d7bbb0d2e7f8857c28bc09fe99f766ef11d99f0f", size = 2202846, upload-time = "2026-11-26T05:30:42.681Z" },
-    { url = "https://files.pythonhosted.org/packages/b9/30/a2cf728e185d3f934ee400bdb0159cf3da3050d1fd1258ed57d4c7577ad5/meds_tab-0.6.0-cp312-cp312-win_amd64.whl", hash = "sha256:2ef122d8365575ec6b498aaffd133539dc64f7f77d1d9c026d5eef0845061845", size = 572541, upload-time = "2026-11-26T05:30:44.196Z" },
-    { url = "https://files.pythonhosted.org/packages/81/b1/7cad0ee5e0ab341e97340f45e40428dc469ae3cb55971d5b3fa92a453edc/meds_tab-0.6.0-cp313-cp313-macosx_15_0_arm64.whl", hash = "sha256:c2011a2e525d4c60b9f89c43e510e92cb7a211f85169c173005a2492b3460bf9", size = 510880, upload-time = "2026-11-26T05:30:45.548Z" },
-    { url = "https://files.pythonhosted.org/packages/d4/40/c08acc6004a88b834ee186e47d1bd65bdfbae518e54aecfab1237e0ad589/meds_tab-0.6.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:794e7700772ea7b60b922093756c4fd66af8d4199d745cf8e98abdf78244d169", size = 2146815, upload-time = "2026-11-26T05:30:47.022Z" },
-    { url = "https://files.pythonhosted.org/packages/29/58/440a7c42ac2ccdad2d982ed4c1e1298c17b7193005a4e3ef664a7ba2fd2f/meds_tab-0.6.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:22380ee88151ae292a33e0d1ac8c8a3864d20956b4ac2a76beb4eb8c782399c4", size = 2208273, upload-time = "2026-11-26T05:30:48.441Z" },
-    { url = "https://files.pythonhosted.org/packages/15/6a/89fc28fe000fbd1e877d3833dd09178f7eecae29ceb39e189e399ca1ba98/meds_tab-0.6.0-cp313-cp313-win_amd64.whl", hash = "sha256:be757170474b35e589d0de3fc890d2291a3df831017db3007af48370628319c6", size = 572547, upload-time = "2026-11-26T05:30:49.874Z" },
-    { url = "https://files.pythonhosted.org/packages/b1/ef/bd1faa667b481e1e95305696f7189a288e753a440d1bd498669656b829df/meds_tab-0.6.0-py3-none-any.whl", hash = "sha256:c19ead00f72281505e038a80fb6d662627d2662df469e882b5027a7eea09c547", size = 133219, upload-time = "2026-11-26T05:30:51.1Z" },
+    { url = "https://files.pythonhosted.org/packages/d0/cc/ed06d39851fde3704f28983aafdaeb2b07c9ae3b3df9e780877ea05dfe9a/meds_tab-0.7.0-cp312-cp312-macosx_15_0_arm64.whl", hash = "sha256:6dad8bbca72876d47a375fb907d2fdfbe82fca122ade16786b6c00bbdeb3b622", size = 540245, upload-time = "2026-12-04T04:36:28.128Z" },
+    { url = "https://files.pythonhosted.org/packages/a9/93/d497e85b88b68144be0ec3094368868da079acfd57a3fb48726446fcbd87/meds_tab-0.7.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:e7c394079e6963658f64a207dd113a2bfe11b6364821014afde958adfe3f3bb5", size = 2463524, upload-time = "2026-12-04T04:36:29.364Z" },
+    { url = "https://files.pythonhosted.org/packages/b5/85/6c0f1b925877df9e9e92a8237f4eae6101209e9a196107ee58a60f153bce/meds_tab-0.7.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:1c63b1a4d8bb06be1f8454354bb4813f94c594324f06a56d40fa2559032e0c27", size = 2527003, upload-time = "2026-12-04T04:36:30.703Z" },
+    { url = "https://files.pythonhosted.org/packages/09/22/4229a84a2e92dda9bce846d132fc69f27d2a41e873bb3652eb188ae27a19/meds_tab-0.7.0-cp312-cp312-win_amd64.whl", hash = "sha256:a5c93b70ed76727adac52476666c2f1ec08b5af9be02a332a72096fb5ec82e2e", size = 599595, upload-time = "2026-12-04T04:36:32.003Z" },
+    { url = "https://files.pythonhosted.org/packages/e0/a4/1a35634c8eafc52c9732bc9265e359d15f2f896f306842d93238f8d7c5f2/meds_tab-0.7.0-cp313-cp313-macosx_15_0_arm64.whl", hash = "sha256:5cf10d5593664712696b94990cb83e2a4d88f0a23bd951dc7ea7d4d78280e945", size = 540255, upload-time = "2026-12-04T04:36:33.309Z" },
+    { url = "https://files.pythonhosted.org/packages/b2/e7/c352b0f1d08800c5d00c3ccdea9611ea8bd9fd33b4600de88c7bd6cdd7f2/meds_tab-0.7.0-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:f089f63c06a0bc250bd6dd9ce7c84325ffedfc270655323566b76e7d407dda7f", size = 2469443, upload-time = "2026-12-04T04:36:34.74Z" },
+    { url = "https://files.pythonhosted.org/packages/92/74/62f0a955b52202ba1f19725047d5caef42a8e8eeac94f12b599decb94be6/meds_tab-0.7.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:f9f88e683968fae7472ed41fd6b2e6f8dd73b0fa3bb806035e29e77b59a1df15", size = 2533532, upload-time = "2026-12-04T04:36:36.167Z" },
+    { url = "https://files.pythonhosted.org/packages/ba/00/a9f0c1e425f1f2820c7c5a1a60d6c4f5599de6dffd36dec44081d1391a77/meds_tab-0.7.0-cp313-cp313-win_amd64.whl", hash = "sha256:33834bd5bfeacc425d40ebc9fcc4284883b3e075a1abfe526f0c5d88e5d6b029", size = 599595, upload-time = "2026-12-04T04:36:37.615Z" },
+    { url = "https://files.pythonhosted.org/packages/03/24/9c182d38c9fc3e6cbbffb11d1b769a64fe8184402a606e03ff1e4ef87ca8/meds_tab-0.7.0-py3-none-any.whl", hash = "sha256:af32a42b5c8ab3e628ce8830cad36b8eb1d82e724dffb62f6228e580f918a243", size = 140040, upload-time = "2026-12-04T04:36:38.77Z" },
 ]
 
 [[package]]
@@ -2687,7 +2687,7 @@ requires-dist = [
     { name = "idna", specifier = ">=3.20" },
     { name = "interpret-core", marker = "extra == 'ebm'", specifier = ">=0.6.0" },
     { name = "mamba-ssm", marker = "extra == 'cuda'", specifier = "==2.3.0" },
-    { name = "meds-tab", marker = "extra == 'meds-tab'", specifier = ">=0.6.0" },
+    { name = "meds-tab", marker = "extra == 'meds-tab'", specifier = ">=0.7.0" },
     { name = "mimic-iv-meds" },
     { name = "omegaconf", marker = "extra == 'survivalpfn'", specifier = ">=2.4.1rc3" },
     { name = "pandas", marker = "extra == 'gemini'", specifier = ">=3.1.2" },
