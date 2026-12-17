@@ -36,7 +36,7 @@ dependencies = [
     "hydra-core>=1.4.0rc3",
     # Eval metrics only (AUROC/AUPRC/Brier score for concept quality) --
     # not used anywhere in the training/inference path itself.
-    "scikit-learn>=1.9.1",
+    "scikit-learn>=1.10.0",
 ]
 
 [project.optional-dependencies]
