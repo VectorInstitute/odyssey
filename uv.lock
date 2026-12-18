@@ -2078,15 +2078,15 @@ wheels = [
 
 [[package]]
 name = "mimic-iv-meds"
-version = "0.4.0"
+version = "0.5.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "meds-extract", extra = ["download"] },
     { name = "sumeds" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/72/10/9a67663a0c629c21bb644f73cf4e4b6d09895875ecb8a58d54e5be63011b/mimic_iv_meds-0.4.0.tar.gz", hash = "sha256:5a394257f16f6cadfcfd640450e90f8b626c5e5e5efb2dce25cf95f3d2e30663", size = 139023, upload-time = "2026-11-21T03:39:45.95Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0e/21/5e4c6adc8d63d89541a666dafa6d150e96c6d5303dc28e8617f3a9a5c324/mimic_iv_meds-0.5.1.tar.gz", hash = "sha256:c8b1513dd949e7d727f720d1b76d6cb6e6f4759a670e2373c08c1b84c8bf6aa6", size = 149039, upload-time = "2026-12-08T20:37:27.472Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/19/a0/bfc0aa126cc161d7310c7af38ff1507df67b7eacb15affced25d46e1cdf6/mimic_iv_meds-0.4.0-py3-none-any.whl", hash = "sha256:3128df6ad3e67f71ccec3af3882419baca2a1931b397cf98e3d53837b3c5b2e7", size = 35525, upload-time = "2026-11-21T03:39:44.519Z" },
+    { url = "https://files.pythonhosted.org/packages/bb/f1/2e84295036eb2f32739420b64d0ce5eae3a9d92d19c1f8b7754e943a0335/mimic_iv_meds-0.5.1-py3-none-any.whl", hash = "sha256:718de465764c5992ca8de764d98952cbef3921423dc9b4fd459f6f86fc46647b", size = 38496, upload-time = "2026-12-08T20:37:25.931Z" },
 ]
 
 [[package]]
