@@ -177,7 +177,7 @@ meds_tab = [
 text = [
     "transformers>=5.27.0",
     "sentencepiece>=0.2.3",
-    "protobuf>=7.37.0",
+    "protobuf>=7.37.1",
 ]
 
 # NOTE: lightning/etc. are intentionally omitted until the concept-
